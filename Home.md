@@ -55,3 +55,11 @@ With some NFT projects, simply holding the NFT in a wallet pays rewards, often i
 In a way, the previous example is a form of staking, however there are other protocols that have staking pools for NFTSs. There are a couple options available to us here. We can enter into staking pools with our crypto, or if appropriate with our NFTs. What is quite often the case in these situations is you are then given an erc20 token that represents your share of the pool (much lie we have in the DAO itself). We can then trade that token on the market if we wish or hold it and collect yield from the pool.
 
 Often times we will also find NFT projects and games that have crypto staking pools, with their own token matched up to ethereum or USDT or whatever. They often pay very high interest rates, so that is another possibility to explore.
+
+## What else can we do with the DAO?
+
+This is not a question that can be easily answered as the direction of the DAO will evolve over time, based on the community interests. Some options that can be looked at is:
+* Becoming governance partners in other projects, through the purchase of a projects governance token or by earning them through other means.
+* Partnerships with other DAO's
+* Entering into the DAO of DAO's, called "UberDao" on the DAOHaus system
+* grant programs to bootstrap developing projects or in very special cases, individual creators who are active members of the DAO.
