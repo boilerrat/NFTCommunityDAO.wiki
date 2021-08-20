@@ -23,3 +23,10 @@ There is a unique opportunity right now in the development of what is known as t
 
 With that there is also the possibility to buy things like racetrack, gas stations and billboards; to name a few. These can be rented out for advertising. In the case of gas stations in racing games, if enough are owned, they can be branded and rented out or sold. Or kept and a steady flow of income brought into the DAO in game gas fees.
 
+### Holding NFTS
+
+With some NFT projects, simply holding the NFT in a wallet pays rewards, often in that projects own token. The NFTCD can simply hold these NFTs in their vault and collect yield for the DAO. It is also possible that holding the NFT can earn yield in other ways, but that does not matter as long as the yield is going back to the DAO.
+
+### Staking NFTs
+
+In a way, the previous example is a form of staking, however there are other protocols that have staking pools for NFTSs. There are a couple options available to us here.
