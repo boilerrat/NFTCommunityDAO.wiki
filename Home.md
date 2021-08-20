@@ -63,3 +63,7 @@ This is not a question that can be easily answered as the direction of the DAO w
 * Partnerships with other DAO's
 * Entering into the DAO of DAO's, called "UberDao" on the DAOHaus system
 * grant programs to bootstrap developing projects or in very special cases, individual creators who are active members of the DAO.
+
+## Can I quit my day job if I join the DAO?
+
+I wouldn't do that just yet, but hopefully one day we can say that involvement in the DAO will be profitable enough to quit your  day job.
