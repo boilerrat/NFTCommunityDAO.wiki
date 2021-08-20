@@ -11,3 +11,5 @@ The system upon which the DAO is summoned is from [DAOhaus](daohaus.club), who t
 
 ## So How Does the DAO make Money?
  
+Mainly through Investments and NFT sales. There is also the possibility to earn "rent". Every move that the DAO makes is for investments is made democratically and onchain. Meaning all votes are calls to a smart contract, as are proposals. The following are samples for the type of proposals that can be made as investments.
+
