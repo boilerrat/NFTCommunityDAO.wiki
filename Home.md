@@ -15,5 +15,11 @@ Mainly through Investments and NFT sales. There is also the possibility to earn 
 
 ### NFT Sales
 
-The DAO will soon have the ability to accept NFTs as tribute in exchange for shares in the DAO. Essentially the DAO will establish the value of the NFT, through market research (or feeling this is often art afterall) and exchange shares for that NFT also based on the average price paid per share to enter the DAO.
+The DAO will soon have the ability to accept NFTs as tribute in exchange for shares in the DAO. Essentially the DAO will establish the value of the NFT, through market research (or feeling this is often art afterall) and exchange shares for that NFT also based on the average price paid per share to enter the DAO. The DAO may also buy NFTs on the open market. All the NFTs are stored in the Nifty Minion vault. This vault may also act as a market place or the DAO can interact directly with Rarible.
+
+### NFT Renting and Franchising on the Metaverse
+
+There is a unique opportunity right now in the development of what is known as the metaverse, which is often a 3 dimensional wonderland. On this a user may purchase real estate and actually create virtual buildings, meant to serve many purposes. It is possible for the NFT Community DAO (NFTCD) to purchase virtual real estate and then rent it out for a continued stream of income into the DAO.
+
+With that there is also the possibility to buy things like racetrack, gas stations and billboards; to name a few. These can be rented out for advertising. In the case of gas stations in racing games, if enough are owned, they can be branded and rented out or sold. Or kept and a steady flow of income brought into the DAO in game gas fees.
 
