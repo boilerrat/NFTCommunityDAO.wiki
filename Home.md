@@ -23,10 +23,14 @@ There is a unique opportunity right now in the development of what is known as t
 
 With that there is also the possibility to buy things like racetrack, gas stations and billboards; to name a few. These can be rented out for advertising. In the case of gas stations in racing games, if enough are owned, they can be branded and rented out or sold. Or kept and a steady flow of income brought into the DAO in game gas fees.
 
+There is also the possibility of renting out NFTs for people to use in games where having a better NFT will earn better rate of return. With us buying as a group, we would be able to purchase some of the highest yield baring in game items available. So (Unless someone in the DAO wanted to play) you could rent out the NFT for a split of the reward revenue. 
+
 ### Holding NFTS
 
 With some NFT projects, simply holding the NFT in a wallet pays rewards, often in that projects own token. The NFTCD can simply hold these NFTs in their vault and collect yield for the DAO. It is also possible that holding the NFT can earn yield in other ways, but that does not matter as long as the yield is going back to the DAO.
 
-### Staking NFTs
+### Staking NFTs and into NFT Projects
 
-In a way, the previous example is a form of staking, however there are other protocols that have staking pools for NFTSs. There are a couple options available to us here.
+In a way, the previous example is a form of staking, however there are other protocols that have staking pools for NFTSs. There are a couple options available to us here. We can enter into staking pools with our crypto, or if appropriate with our NFTs. What is quite often the case in these situations is you are then given an erc20 token that represents your share of the pool (much lie we have in the DAO itself). We can then trade that token on the market if we wish or hold it and collect yield from the pool.
+
+Often times we will also find NFT projects and games that have crypto staking pools, with their own token matched up to ethereum or USDT or whatever. They often pay very high interest rates, so that is another possibility to explore.
