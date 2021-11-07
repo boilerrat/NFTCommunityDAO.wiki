@@ -23,7 +23,6 @@ Meeting Minutes
    > Finance
    > Research
 
-# # ## ## 
 3. Contribution Reward System `20min`
    > Creating a social token
    > Tracking contributions (source cred, coordinape, Wayfare Discord Bot)
@@ -45,9 +44,9 @@ Meeting Minutes
 
 :::
 
-# Weekly Report 
+## Weekly Report 
 
-## Social
+### Social
 
 - Twitter 1448 Followers
 - [Twitter Data](https://docs.google.com/spreadsheets/d/1Ytdgv9_xyUrFqgih6xrJo0xGeE5zMkkAsitapqHyJC4/edit#gid=1816850827)
@@ -57,25 +56,25 @@ Meeting Minutes
 - Telegram.... it's there
 
 
-## Ethereum DAO/xDaiD/Polygon DAO's
+### Ethereum DAO/xDaiD/Polygon DAO's
 
-### Ethereum
+#### Ethereum
   - 3 memebers 401 issued shares
   - .2 Eth in the Vault 2 NFTs
   - Vaults can now sell directly to Rarible
   - 1 Outstanding proposal for 100 shares, waiting on gas to come down to process
 
-### Polygon
+#### Polygon
   -  2 memebers 277 issued shares
   - 150 DAI in vault
   - 1 proposal in voting for 200 shares (balance from eth)
 
-### xDAI, 3 memembers 400 issued shares
+#### xDAI, 3 memembers 400 issued shares
   - 0 in vault
   - being used as main governance chain
   - has a gnosis safe set up, should allow control of funds on mainnet from calls made from xDAI
 
-## Channel Reshuffle 
+### Channel Reshuffle 
 
 - added channels for circles of interest. Users must go to circles of interest channel and select the emoji for any groups they would like to contribute to. 
 - deleted a few channels that weren't being used.
@@ -83,12 +82,12 @@ Meeting Minutes
 
 
 
-## Contribution Reward System
+### Contribution Reward System
 
 - possibly creating a token
 - open to ideas
 
-## New Discord Bots 
+### New Discord Bots 
 
 - Craig: recording us now
 - Wayfare: tasks and quests. Turns out not spefic to server.
